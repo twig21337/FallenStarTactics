@@ -1,0 +1,70 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/expedition/reward_screen.gd" id="1_1uqxw"]
+
+[node name="RewardScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1uqxw")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(420, 320)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -210.0
+offset_top = -160.0
+offset_right = 210.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="Panel"]
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 240.0
+offset_bottom = 40.0
+text = "Choose One Relic"
+
+[node name="RelicLabel" type="Label" parent="Panel"]
+offset_left = 16.0
+offset_top = 52.0
+offset_right = 150.0
+offset_bottom = 74.0
+text = "Relics"
+
+[node name="RelicList" type="VBoxContainer" parent="Panel"]
+offset_left = 16.0
+offset_top = 80.0
+offset_right = 190.0
+offset_bottom = 240.0
+
+[node name="HeroLabel" type="Label" parent="Panel"]
+offset_left = 220.0
+offset_top = 52.0
+offset_right = 354.0
+offset_bottom = 74.0
+text = "Apply To"
+
+[node name="HeroList" type="VBoxContainer" parent="Panel"]
+offset_left = 220.0
+offset_top = 80.0
+offset_right = 394.0
+offset_bottom = 240.0
+
+[node name="ConfirmButton" type="Button" parent="Panel"]
+offset_left = 150.0
+offset_top = 270.0
+offset_right = 270.0
+offset_bottom = 306.0
+disabled = true
+text = "Confirm"
+
+[connection signal="pressed" from="Panel/ConfirmButton" to="." method="_on_confirm_button_pressed"]

@@ -1,0 +1,77 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/combat_scene.gd" id="1_2vv3w"]
+[ext_resource type="Script" path="res://scripts/combat/grid_manager.gd" id="2_6ix7t"]
+[ext_resource type="Script" path="res://scripts/combat/movement_system.gd" id="3_d2vot"]
+[ext_resource type="Script" path="res://scripts/combat/turn_manager.gd" id="4_h7n4q"]
+[ext_resource type="Script" path="res://scripts/combat/damage_system.gd" id="5_vw6m0"]
+[ext_resource type="Script" path="res://scripts/combat/status_system.gd" id="6_3dg7g"]
+[ext_resource type="Script" path="res://scripts/combat/enemy_ai.gd" id="7_6t4bs"]
+[ext_resource type="Script" path="res://scripts/combat/intent_system.gd" id="8_f6cx0"]
+[ext_resource type="Script" path="res://scripts/combat/objective_system.gd" id="9_b1s8v"]
+
+[node name="CombatScene" type="Node2D"]
+script = ExtResource("1_2vv3w")
+
+[node name="GridManager" type="Node2D" parent="."]
+script = ExtResource("2_6ix7t")
+
+[node name="MovementSystem" type="Node2D" parent="."]
+script = ExtResource("3_d2vot")
+
+[node name="TurnManager" type="Node" parent="."]
+script = ExtResource("4_h7n4q")
+
+[node name="DamageSystem" type="Node" parent="."]
+script = ExtResource("5_vw6m0")
+status_system_path = NodePath("../StatusSystem")
+
+[node name="StatusSystem" type="Node" parent="."]
+script = ExtResource("6_3dg7g")
+
+[node name="ObjectiveSystem" type="Node" parent="."]
+script = ExtResource("9_b1s8v")
+
+[node name="EnemyAI" type="Node" parent="."]
+script = ExtResource("7_6t4bs")
+
+[node name="IntentSystem" type="Node2D" parent="."]
+script = ExtResource("8_f6cx0")
+
+[node name="UnitLayer" type="Node2D" parent="."]
+
+[node name="CombatHud" type="CanvasLayer" parent="."]
+
+[node name="RoundLabel" type="Label" parent="CombatHud"]
+offset_left = 8.0
+offset_top = 16.0
+offset_right = 132.0
+offset_bottom = 39.0
+text = "Round 1"
+
+[node name="PhaseLabel" type="Label" parent="CombatHud"]
+offset_left = 8.0
+offset_top = 44.0
+offset_right = 140.0
+offset_bottom = 67.0
+text = "Enemy Intent Phase"
+
+[node name="EndTurnButton" type="Button" parent="CombatHud"]
+offset_left = 8.0
+offset_top = 76.0
+offset_right = 108.0
+offset_bottom = 112.0
+text = "End Turn"
+
+[node name="SelectedUnitLabel" type="Label" parent="CombatHud"]
+offset_left = 8.0
+offset_top = 124.0
+offset_right = 140.0
+offset_bottom = 147.0
+text = "Selected: None"
+
+[node name="AbilityList" type="VBoxContainer" parent="CombatHud"]
+offset_left = 8.0
+offset_top = 156.0
+offset_right = 148.0
+offset_bottom = 340.0

@@ -1,0 +1,71 @@
+{
+  "version": "0.1",
+  "enemies": [
+    {
+      "id": "enemy_crawler",
+      "name": "Crawler",
+      "stats": {
+        "hp": 18,
+        "move": 4,
+        "armor": 0,
+        "power": 4,
+        "range": 1
+      },
+      "intent_rules": {
+        "type": "crawler"
+      },
+      "abilities": [
+        "pounce"
+      ]
+    },
+    {
+      "id": "enemy_brute",
+      "name": "Brute",
+      "stats": {
+        "hp": 30,
+        "move": 2,
+        "armor": 2,
+        "power": 6,
+        "range": 1
+      },
+      "intent_rules": {
+        "type": "brute"
+      },
+      "abilities": [
+        "smash"
+      ]
+    },
+    {
+      "id": "enemy_spitter",
+      "name": "Spitter",
+      "stats": {
+        "hp": 20,
+        "move": 2,
+        "armor": 1,
+        "power": 4,
+        "range": 5
+      },
+      "intent_rules": {
+        "type": "spitter"
+      },
+      "abilities": [
+        "spit"
+      ]
+    },
+    {
+      "id": "enemy_anchor",
+      "name": "Anchor",
+      "stats": {
+        "hp": 20,
+        "move": 0,
+        "armor": 2,
+        "power": 0,
+        "range": 0
+      },
+      "intent_rules": {
+        "type": "none"
+      },
+      "abilities": []
+    }
+  ]
+}

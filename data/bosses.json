@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "bosses": [
+    {
+      "id": "boss_marrow_knight",
+      "name": "Marrow-Knight",
+      "stats": {
+        "hp": 42,
+        "move": 2,
+        "armor": 3,
+        "power": 7,
+        "range": 1
+      },
+      "abilities": [
+        "marrow_bone_cleave",
+        "marrow_raise_bone_wall",
+        "marrow_punish_the_lone"
+      ],
+      "intent_rules": {
+        "type": "marrow_knight"
+      }
+    }
+  ]
+}

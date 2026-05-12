@@ -1,0 +1,52 @@
+{
+  "version": "0.1",
+  "heroes": [
+    {
+      "id": "hero_vanguard",
+      "name": "Vanguard",
+      "stats": {
+        "hp": 32,
+        "move": 3,
+        "armor": 3,
+        "power": 5,
+        "range": 1
+      },
+      "abilities": [
+        "vanguard_strike",
+        "vanguard_shield_wall",
+        "vanguard_bash"
+      ]
+    },
+    {
+      "id": "hero_skirmisher",
+      "name": "Skirmisher",
+      "stats": {
+        "hp": 24,
+        "move": 4,
+        "armor": 1,
+        "power": 5,
+        "range": 3
+      },
+      "abilities": [
+        "skirmisher_quick_strike",
+        "skirmisher_backstab"
+      ]
+    },
+    {
+      "id": "hero_hexer",
+      "name": "Hexer",
+      "stats": {
+        "hp": 20,
+        "move": 3,
+        "armor": 0,
+        "power": 6,
+        "range": 4
+      },
+      "abilities": [
+        "hexer_hex_bolt",
+        "hexer_mark",
+        "hexer_pull"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "0.1",
+  "terrain_types": [
+    {
+      "id": "normal",
+      "name": "Normal Tile",
+      "walkable": true,
+      "blocks_los": false,
+      "color": "#4d5f73"
+    },
+    {
+      "id": "fire",
+      "name": "Fire Tile",
+      "walkable": true,
+      "blocks_los": false,
+      "color": "#d16a3a"
+    },
+    {
+      "id": "mire",
+      "name": "Mire Tile",
+      "walkable": true,
+      "blocks_los": false,
+      "color": "#556b2f"
+    },
+    {
+      "id": "crystal_block",
+      "name": "Crystal Block",
+      "walkable": false,
+      "blocks_los": true,
+      "color": "#67b7d1"
+    },
+    {
+      "id": "bone_wall",
+      "name": "Bone Wall",
+      "walkable": false,
+      "blocks_los": true,
+      "color": "#d8d0be"
+    },
+    {
+      "id": "relic",
+      "name": "Relic Tile",
+      "walkable": true,
+      "blocks_los": false,
+      "color": "#d1b454"
+    }
+  ]
+}

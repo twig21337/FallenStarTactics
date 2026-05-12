@@ -1,0 +1,26 @@
+{
+  "version": "0.1",
+  "relics": [
+    {
+      "id": "relic_iron_sigil",
+      "name": "Iron Sigil",
+      "stat_bonuses": {
+        "armor": 1
+      }
+    },
+    {
+      "id": "relic_ember_charm",
+      "name": "Ember Charm",
+      "stat_bonuses": {
+        "power": 1
+      }
+    },
+    {
+      "id": "relic_stride_ribbon",
+      "name": "Stride Ribbon",
+      "stat_bonuses": {
+        "move": 1
+      }
+    }
+  ]
+}

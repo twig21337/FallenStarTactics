@@ -1,0 +1,81 @@
+{
+  "version": "0.1",
+  "abilities": [
+    {
+      "id": "vanguard_strike",
+      "name": "Vanguard Strike",
+      "target": "enemy",
+      "range_stat": true,
+      "damage_bonus": 0
+    },
+    {
+      "id": "vanguard_shield_wall",
+      "name": "Vanguard Shield Wall",
+      "target": "self",
+      "guard_stacks": 2
+    },
+    {
+      "id": "vanguard_bash",
+      "name": "Vanguard Bash",
+      "target": "enemy",
+      "range_stat": true,
+      "damage_bonus": 0,
+      "forced_movement": "push"
+    },
+    {
+      "id": "skirmisher_quick_strike",
+      "name": "Skirmisher Quick Strike",
+      "target": "enemy",
+      "range_stat": true,
+      "damage_bonus": 1
+    },
+    {
+      "id": "skirmisher_backstab",
+      "name": "Skirmisher Backstab",
+      "target": "enemy",
+      "range_stat": true,
+      "damage_bonus": 0,
+      "flanked_bonus_damage": 2
+    },
+    {
+      "id": "hexer_hex_bolt",
+      "name": "Hexer Hex Bolt",
+      "target": "enemy",
+      "range_stat": true,
+      "damage_bonus": 0
+    },
+    {
+      "id": "hexer_mark",
+      "name": "Hexer Mark",
+      "target": "enemy",
+      "range_stat": true,
+      "apply_status": "marked",
+      "status_stacks": 1
+    },
+    {
+      "id": "hexer_pull",
+      "name": "Hexer Pull",
+      "target": "enemy",
+      "range_stat": true,
+      "damage_bonus": 0,
+      "forced_movement": "pull"
+    },
+    {
+      "id": "marrow_bone_cleave",
+      "name": "Bone Cleave",
+      "target": "enemy",
+      "damage_bonus": 0
+    },
+    {
+      "id": "marrow_raise_bone_wall",
+      "name": "Raise Bone Wall",
+      "target": "none"
+    },
+    {
+      "id": "marrow_punish_the_lone",
+      "name": "Punish the Lone",
+      "target": "enemy",
+      "damage_bonus": 0
+    }
+  ]
+}

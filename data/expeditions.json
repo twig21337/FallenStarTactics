@@ -1,0 +1,50 @@
+{
+  "version": "0.1",
+  "expeditions": [
+    {
+      "id": "expedition_one_descent",
+      "name": "Expedition One: Descent",
+      "start_node_id": "node_1",
+      "nodes": [
+        {
+          "id": "node_1",
+          "name": "Node 1",
+          "type": "combat",
+          "encounter_id": "clear_the_nest",
+          "reward_relic_ids": ["relic_iron_sigil", "relic_ember_charm"],
+          "next_node_ids": ["node_2"]
+        },
+        {
+          "id": "node_2",
+          "name": "Node 2",
+          "type": "combat",
+          "encounter_id": "break_the_anchor",
+          "reward_relic_ids": ["relic_stride_ribbon", "relic_iron_sigil"],
+          "next_node_ids": ["node_3a", "node_3b"]
+        },
+        {
+          "id": "node_3a",
+          "name": "Node 3A",
+          "type": "relic_cache",
+          "reward_relic_ids": ["relic_ember_charm", "relic_stride_ribbon"],
+          "next_node_ids": ["node_4"]
+        },
+        {
+          "id": "node_3b",
+          "name": "Node 3B",
+          "type": "combat",
+          "encounter_id": "hold_formation",
+          "reward_relic_ids": ["relic_iron_sigil", "relic_ember_charm"],
+          "next_node_ids": ["node_4"]
+        },
+        {
+          "id": "node_4",
+          "name": "Node 4",
+          "type": "combat",
+          "encounter_id": "marrow_knight",
+          "next_node_ids": []
+        }
+      ]
+    }
+  ]
+}

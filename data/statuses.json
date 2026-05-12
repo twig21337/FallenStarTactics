@@ -1,0 +1,13 @@
+{
+  "version": "0.1",
+  "statuses": [
+    {
+      "id": "guard",
+      "name": "Guard"
+    },
+    {
+      "id": "marked",
+      "name": "Marked"
+    }
+  ]
+}

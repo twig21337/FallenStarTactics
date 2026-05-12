@@ -1,0 +1,170 @@
+{
+  "version": "0.1",
+  "encounters": [
+    {
+      "id": "clear_the_nest",
+      "name": "Clear the Nest",
+      "objective": {
+        "type": "defeat_all_enemies"
+      },
+      "terrain_id": "normal",
+      "width": 8,
+      "height": 8,
+      "hero_spawn_points": [
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 1,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 7
+        }
+      ],
+      "terrain": [
+        {
+          "x": 1,
+          "y": 1,
+          "terrain_id": "fire"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "terrain_id": "mire"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "terrain_id": "crystal_block"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "terrain_id": "bone_wall"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "terrain_id": "relic"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "terrain_id": "bone_wall"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "terrain_id": "crystal_block"
+        }
+      ],
+      "enemies": [
+        {
+          "unit_id": "enemy_crawler",
+          "x": 7,
+          "y": 6
+        },
+        {
+          "unit_id": "enemy_brute",
+          "x": 6,
+          "y": 4
+        },
+        {
+          "unit_id": "enemy_spitter",
+          "x": 7,
+          "y": 2
+        }
+      ]
+    },
+    {
+      "id": "break_the_anchor",
+      "name": "Break the Anchor",
+      "objective": {
+        "type": "destroy_object",
+        "target_unit_id": "enemy_anchor"
+      },
+      "bonus_conditions": [
+        {
+          "type": "destroy_before_round",
+          "round": 4
+        }
+      ],
+      "terrain_id": "normal",
+      "width": 8,
+      "height": 8,
+      "hero_spawn_points": [
+        {"x": 0, "y": 6},
+        {"x": 1, "y": 7},
+        {"x": 0, "y": 7}
+      ],
+      "terrain": [
+        {"x": 3, "y": 3, "terrain_id": "fire"},
+        {"x": 4, "y": 3, "terrain_id": "fire"},
+        {"x": 5, "y": 3, "terrain_id": "bone_wall"}
+      ],
+      "enemies": [
+        {"unit_id": "enemy_anchor", "x": 5, "y": 4},
+        {"unit_id": "enemy_crawler", "x": 6, "y": 5},
+        {"unit_id": "enemy_spitter", "x": 7, "y": 2}
+      ]
+    },
+    {
+      "id": "hold_formation",
+      "name": "Hold Formation",
+      "objective": {
+        "type": "survive_rounds",
+        "rounds": 4
+      },
+      "bonus_conditions": [
+        {
+          "type": "no_hero_isolated_at_round_end"
+        }
+      ],
+      "terrain_id": "normal",
+      "width": 8,
+      "height": 8,
+      "hero_spawn_points": [
+        {"x": 1, "y": 6},
+        {"x": 2, "y": 7},
+        {"x": 1, "y": 7}
+      ],
+      "terrain": [
+        {"x": 3, "y": 2, "terrain_id": "mire"},
+        {"x": 4, "y": 2, "terrain_id": "mire"},
+        {"x": 5, "y": 2, "terrain_id": "fire"}
+      ],
+      "enemies": [
+        {"unit_id": "enemy_crawler", "x": 7, "y": 6},
+        {"unit_id": "enemy_brute", "x": 6, "y": 3}
+      ]
+    },
+    {
+      "id": "marrow_knight",
+      "name": "Marrow-Knight",
+      "objective": {
+        "type": "defeat_boss",
+        "target_unit_id": "boss_marrow_knight"
+      },
+      "terrain_id": "normal",
+      "width": 8,
+      "height": 8,
+      "hero_spawn_points": [
+        {"x": 0, "y": 6},
+        {"x": 1, "y": 7},
+        {"x": 0, "y": 7}
+      ],
+      "terrain": [
+        {"x": 2, "y": 4, "terrain_id": "fire"},
+        {"x": 3, "y": 4, "terrain_id": "fire"},
+        {"x": 4, "y": 1, "terrain_id": "bone_wall"}
+      ],
+      "enemies": [
+        {"unit_id": "boss_marrow_knight", "x": 6, "y": 4},
+        {"unit_id": "enemy_spitter", "x": 7, "y": 1}
+      ]
+    }
+  ]
+}

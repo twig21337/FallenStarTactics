@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/expedition/expedition_manager.gd" id="1_p8t4s"]
+
+[node name="ExpeditionScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_p8t4s")
+
+[node name="CombatHost" type="Node" parent="."]
+
+[node name="Hud" type="CanvasLayer" parent="."]
+
+[node name="NodeLabel" type="Label" parent="Hud"]
+offset_left = 584.0
+offset_top = 16.0
+offset_right = 760.0
+offset_bottom = 40.0
+text = "Current Node"
+
+[node name="StatusLabel" type="Label" parent="Hud"]
+offset_left = 584.0
+offset_top = 46.0
+offset_right = 760.0
+offset_bottom = 70.0
+text = "Status"
+
+[node name="RetreatButton" type="Button" parent="Hud"]
+offset_left = 584.0
+offset_top = 80.0
+offset_right = 688.0
+offset_bottom = 114.0
+text = "Retreat"
+
+[node name="NextNodesList" type="VBoxContainer" parent="Hud"]
+offset_left = 584.0
+offset_top = 126.0
+offset_right = 760.0
+offset_bottom = 320.0
+
+[node name="OverlayLabel" type="Label" parent="Hud"]
+visible = false
+offset_left = 240.0
+offset_top = 16.0
+offset_right = 560.0
+offset_bottom = 60.0
+text = "Overlay"
